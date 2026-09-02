@@ -1,6 +1,6 @@
 'use client';
 import { motion } from 'framer-motion';
-import { Mail, Github, Linkedin, Globe, CalendarDays, MapPin } from 'lucide-react';
+import { Mail, Github, Linkedin, CalendarDays } from 'lucide-react';
 
 const transition = { type: "spring" as const, stiffness: 300, damping: 25 };
 
@@ -27,25 +27,11 @@ const contacts = [
     description: 'Professional profile',
   },
   {
-    icon: Globe,
-    label: 'Portfolio',
-    value: 'niyati-portfolio-ten.vercel.app',
-    href: 'https://niyati-portfolio-ten.vercel.app/',
-    description: 'Full portfolio website',
-  },
-  {
     icon: CalendarDays,
     label: 'Schedule a Call',
     value: 'topmate.io/niyati_nehal',
     href: 'https://topmate.io/niyati_nehal/1604225',
     description: 'Book a slot — free intro call',
-  },
-  {
-    icon: MapPin,
-    label: 'Location',
-    value: 'Bangalore, India',
-    href: null,
-    description: 'Available for remote & on-site',
   },
 ];
 

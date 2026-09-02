@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Github, Linkedin, Mail, ExternalLink } from 'lucide-react';
+import { Github, Linkedin, Mail } from 'lucide-react';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -24,12 +24,6 @@ const Footer = () => {
       url: 'mailto:niyatinehal67@gmail.com',
       color: 'hover:text-lime-400'
     },
-    {
-      name: 'Portfolio',
-      icon: ExternalLink,
-      url: 'https://niyati-nehal.netlify.app/',
-      color: 'hover:text-green-400'
-    }
   ];
 
   return (
