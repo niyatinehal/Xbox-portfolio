@@ -1,11 +1,19 @@
-'use client';
-import React, { useState, useEffect } from 'react';
-import { motion, useMotionValue, useSpring } from 'framer-motion';
-import { GraduationCap, MapPin, Mail, User, Code, Star, Briefcase } from 'lucide-react';
+"use client";
+import React, { useState, useEffect } from "react";
+import { motion, useMotionValue, useSpring } from "framer-motion";
+import {
+  GraduationCap,
+  MapPin,
+  Mail,
+  User,
+  Code,
+  Star,
+  Briefcase,
+} from "lucide-react";
 
 export default function ProfilePage() {
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
-  
+
   // Smooth cursor following
   const cursorX = useMotionValue(0);
   const cursorY = useMotionValue(0);
@@ -20,11 +28,11 @@ export default function ProfilePage() {
       cursorY.set(e.clientY - 16);
     };
 
-    window.addEventListener('mousemove', updateMousePosition);
-    return () => window.removeEventListener('mousemove', updateMousePosition);
+    window.addEventListener("mousemove", updateMousePosition);
+    return () => window.removeEventListener("mousemove", updateMousePosition);
   }, [cursorX, cursorY]);
 
-  const transition = { type: 'spring', stiffness: 300, damping: 25 };
+  const transition = { type: "spring", stiffness: 300, damping: 25 };
 
   return (
     <main className="min-h-screen bg-gradient-radial from-gray-950 via-black to-gray-900 relative overflow-hidden">
@@ -39,11 +47,11 @@ export default function ProfilePage() {
           transition={{
             duration: 8,
             repeat: Infinity,
-            ease: "easeInOut"
+            ease: "easeInOut",
           }}
           className="absolute top-1/4 left-1/4 w-96 h-96 bg-lime-400/10 rounded-full blur-3xl"
         />
-        
+
         <motion.div
           animate={{
             scale: [1.2, 1, 1.2],
@@ -53,20 +61,20 @@ export default function ProfilePage() {
             duration: 10,
             repeat: Infinity,
             ease: "easeInOut",
-            delay: 2
+            delay: 2,
           }}
           className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-green-500/8 rounded-full blur-3xl"
         />
 
         {/* Grid pattern */}
-        <div 
+        <div
           className="absolute inset-0 opacity-5"
           style={{
             backgroundImage: `
               linear-gradient(rgba(163, 230, 53, 0.1) 1px, transparent 1px),
               linear-gradient(90deg, rgba(163, 230, 53, 0.1) 1px, transparent 1px)
             `,
-            backgroundSize: '50px 50px'
+            backgroundSize: "50px 50px",
           }}
         />
       </div>
@@ -86,9 +94,9 @@ export default function ProfilePage() {
           initial={{ opacity: 0, y: 40, scale: 0.9 }}
           animate={{ opacity: 1, y: 0, scale: 1 }}
           transition={{ ...transition, delay: 0.2 }}
-          whileHover={{ 
+          whileHover={{
             scale: 1.02,
-            transition: { duration: 0.3 }
+            transition: { duration: 0.3 },
           }}
           className="max-w-4xl w-full"
         >
@@ -96,7 +104,7 @@ export default function ProfilePage() {
           <div className="relative group">
             {/* Glow effect */}
             <div className="absolute -inset-1 bg-gradient-to-r from-lime-400/20 to-green-500/20 rounded-3xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-            
+
             <div className="relative bg-gray-900/60 backdrop-blur-xl border border-gray-700/50 group-hover:border-lime-400/80 rounded-3xl p-8 md:p-12 shadow-2xl transition-all duration-500">
               {/* Header Section */}
               <div className="flex flex-col md:flex-row items-center md:items-start gap-8 mb-8">
@@ -105,10 +113,10 @@ export default function ProfilePage() {
                   initial={{ opacity: 0, scale: 0.5, rotate: -10 }}
                   animate={{ opacity: 1, scale: 1, rotate: 0 }}
                   transition={{ ...transition, delay: 0.4 }}
-                  whileHover={{ 
-                    scale: 1.1, 
+                  whileHover={{
+                    scale: 1.1,
                     rotate: 5,
-                    transition: { duration: 0.3 }
+                    transition: { duration: 0.3 },
                   }}
                   className="relative"
                 >
@@ -117,19 +125,19 @@ export default function ProfilePage() {
                       boxShadow: [
                         "0 0 20px rgba(163, 230, 53, 0.3)",
                         "0 0 40px rgba(163, 230, 53, 0.5)",
-                        "0 0 20px rgba(163, 230, 53, 0.3)"
-                      ]
+                        "0 0 20px rgba(163, 230, 53, 0.3)",
+                      ],
                     }}
                     transition={{
                       duration: 3,
                       repeat: Infinity,
-                      ease: "easeInOut"
+                      ease: "easeInOut",
                     }}
                     className="w-32 h-32 rounded-full bg-gradient-to-br from-lime-400 to-green-500 flex items-center justify-center text-black font-bold text-4xl"
                   >
                     NN
                   </motion.div>
-                  
+
                   {/* Floating particles around avatar */}
                   <motion.div
                     animate={{
@@ -138,7 +146,7 @@ export default function ProfilePage() {
                     transition={{
                       duration: 20,
                       repeat: Infinity,
-                      ease: "linear"
+                      ease: "linear",
                     }}
                     className="absolute inset-0"
                   >
@@ -158,14 +166,14 @@ export default function ProfilePage() {
                   >
                     Niyati Nehal
                   </motion.h1>
-                  
+
                   <motion.p
                     initial={{ opacity: 0, x: -30 }}
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ ...transition, delay: 0.6 }}
                     className="text-xl text-gray-300 font-semibold mb-1"
                   >
-                    Fullstack Developer
+                    Product-focused Full-Stack Developer
                   </motion.p>
                   <motion.p
                     initial={{ opacity: 0, x: -30 }}
@@ -173,7 +181,8 @@ export default function ProfilePage() {
                     transition={{ ...transition, delay: 0.65 }}
                     className="text-sm text-lime-400/80 mb-4"
                   >
-                    The right developer for SaaS Founders &amp; Coaches
+                    Websites, SaaS products & client experiences built for
+                    growth
                   </motion.p>
 
                   {/* XP Bar */}
@@ -211,9 +220,12 @@ export default function ProfilePage() {
                   About Me
                 </h2>
                 <p className="text-gray-300 text-lg leading-relaxed">
-                  2 years of fullstack experience building production-ready Next.js frontends. Specializes in
-                  Next.js dashboards, client portals, and SaaS landing pages — all TypeScript, deployed to Vercel,
-                  fixed price and fixed timeline. Smart India Hackathon Finalist. Available for freelance and full-time opportunities.
+                  I design and build premium digital products for businesses
+                  that need clarity, speed, and a modern user experience. My
+                  work spans SaaS dashboards, client portals, founder-facing
+                  marketing sites, and product experiences that look sharp and
+                  feel easy to use. I focus on clean execution, business-minded
+                  UX, and reliable delivery from prototype to production.
                 </p>
               </motion.div>
 
@@ -231,9 +243,15 @@ export default function ProfilePage() {
                     <GraduationCap className="w-6 h-6 text-lime-400" />
                   </div>
                   <div>
-                    <h3 className="text-lime-300 font-semibold mb-1">Education</h3>
-                    <p className="text-gray-300 text-sm">Rewa Engineering College</p>
-                    <p className="text-gray-400 text-sm">B.Tech in CSE • CGPA: 8.34</p>
+                    <h3 className="text-lime-300 font-semibold mb-1">
+                      Education
+                    </h3>
+                    <p className="text-gray-300 text-sm">
+                      Rewa Engineering College
+                    </p>
+                    <p className="text-gray-400 text-sm">
+                      B.Tech in CSE • CGPA: 8.34
+                    </p>
                   </div>
                 </motion.div>
 
@@ -249,9 +267,13 @@ export default function ProfilePage() {
                     <MapPin className="w-6 h-6 text-lime-400" />
                   </div>
                   <div>
-                    <h3 className="text-lime-300 font-semibold mb-1">Location</h3>
+                    <h3 className="text-lime-300 font-semibold mb-1">
+                      Location
+                    </h3>
                     <p className="text-gray-300 text-sm">Bangalore, India</p>
-                    <p className="text-gray-400 text-sm">Available for remote work</p>
+                    <p className="text-gray-400 text-sm">
+                      Available for remote work
+                    </p>
                   </div>
                 </motion.div>
 
@@ -267,9 +289,15 @@ export default function ProfilePage() {
                     <Mail className="w-6 h-6 text-lime-400" />
                   </div>
                   <div>
-                    <h3 className="text-lime-300 font-semibold mb-1">Contact</h3>
-                    <p className="text-gray-300 text-sm">niyatinehal67@gmail.com</p>
-                    <p className="text-gray-400 text-sm">Open to opportunities</p>
+                    <h3 className="text-lime-300 font-semibold mb-1">
+                      Contact
+                    </h3>
+                    <p className="text-gray-300 text-sm">
+                      niyatinehal67@gmail.com
+                    </p>
+                    <p className="text-gray-400 text-sm">
+                      Open to opportunities
+                    </p>
                   </div>
                 </motion.div>
 
@@ -285,9 +313,13 @@ export default function ProfilePage() {
                     <Star className="w-6 h-6 text-lime-400" />
                   </div>
                   <div>
-                    <h3 className="text-lime-300 font-semibold mb-1">Achievement</h3>
+                    <h3 className="text-lime-300 font-semibold mb-1">
+                      Achievement
+                    </h3>
                     <p className="text-gray-300 text-sm">SIH Finalist</p>
-                    <p className="text-gray-400 text-sm">Smart India Hackathon</p>
+                    <p className="text-gray-400 text-sm">
+                      Smart India Hackathon
+                    </p>
                   </div>
                 </motion.div>
               </div>
@@ -304,7 +336,24 @@ export default function ProfilePage() {
                   Tech Stack
                 </h2>
                 <div className="flex flex-wrap gap-3">
-                  {['Next.js 15', 'React.js', 'TypeScript', 'Node.js', 'Express.js', 'PostgreSQL', 'MongoDB', 'Drizzle ORM', 'TanStack Query', 'Tailwind CSS', 'WebSocket', 'Three.js', 'Redux', 'Recharts', 'Turborepo', 'Vercel'].map((tech, index) => (
+                  {[
+                    "Next.js 15",
+                    "React.js",
+                    "TypeScript",
+                    "Node.js",
+                    "Express.js",
+                    "PostgreSQL",
+                    "MongoDB",
+                    "Drizzle ORM",
+                    "TanStack Query",
+                    "Tailwind CSS",
+                    "WebSocket",
+                    "Three.js",
+                    "Redux",
+                    "Recharts",
+                    "Turborepo",
+                    "Vercel",
+                  ].map((tech, index) => (
                     <motion.span
                       key={tech}
                       initial={{ opacity: 0, scale: 0.8 }}
@@ -333,32 +382,36 @@ export default function ProfilePage() {
                 <div className="space-y-4">
                   {[
                     {
-                      role: 'Full-stack Developer',
-                      company: 'CodeDecoders',
-                      period: 'Oct 2025 – Present',
-                      location: 'Ahmedabad, Gujarat · On-site',
-                      details: 'Building full-stack SaaS apps with Next.js 15 and TanStack Query; delivering production-ready TypeScript frontends to Vercel; developing client portals and dashboards.',
+                      role: "Full-stack Developer",
+                      company: "CodeDecoders",
+                      period: "Oct 2025 – Present",
+                      location: "Ahmedabad, Gujarat · On-site",
+                      details:
+                        "Building full-stack SaaS apps with Next.js 15 and TanStack Query; delivering production-ready TypeScript frontends to Vercel; developing client portals and dashboards.",
                     },
                     {
-                      role: 'Software Development Engineer',
-                      company: 'Greendzine Technologies Pvt. Ltd.',
-                      period: 'May 2024 – May 2025',
-                      location: 'Bangalore, Karnataka · On-site',
-                      details: 'Led React.js frontend development for internal dashboards; integrated JSON-based REST APIs; improved component architecture; participated in code reviews.',
+                      role: "Software Development Engineer",
+                      company: "Greendzine Technologies Pvt. Ltd.",
+                      period: "May 2024 – May 2025",
+                      location: "Bangalore, Karnataka · On-site",
+                      details:
+                        "Led React.js frontend development for internal dashboards; integrated JSON-based REST APIs; improved component architecture; participated in code reviews.",
                     },
                     {
-                      role: 'SDE Intern',
-                      company: 'Greendzine Technologies Pvt. Ltd.',
-                      period: 'Aug 2023 – Apr 2024',
-                      location: 'Bengaluru, Karnataka · On-site',
-                      details: 'Built responsive UI components with HTML, CSS, React.js; delivered features in sprint cycles; contributed to production codebase from month one.',
+                      role: "SDE Intern",
+                      company: "Greendzine Technologies Pvt. Ltd.",
+                      period: "Aug 2023 – Apr 2024",
+                      location: "Bengaluru, Karnataka · On-site",
+                      details:
+                        "Built responsive UI components with HTML, CSS, React.js; delivered features in sprint cycles; contributed to production codebase from month one.",
                     },
                     {
-                      role: 'Web Development Intern',
-                      company: 'Your Jinnie',
-                      period: 'Nov 2022 – May 2023',
-                      location: 'India · Remote',
-                      details: 'Built interactive web interfaces; developed frontend components; gained hands-on React.js experience in an early-stage startup.',
+                      role: "Web Development Intern",
+                      company: "Your Jinnie",
+                      period: "Nov 2022 – May 2023",
+                      location: "India · Remote",
+                      details:
+                        "Built interactive web interfaces; developed frontend components; gained hands-on React.js experience in an early-stage startup.",
                     },
                   ].map((job, index) => (
                     <motion.div
@@ -370,12 +423,22 @@ export default function ProfilePage() {
                       className="p-4 rounded-xl bg-gray-800/50 border border-gray-700/50 hover:border-lime-400/50 transition-all duration-300"
                     >
                       <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-1 mb-2">
-                        <h3 className="text-lime-300 font-semibold">{job.role}</h3>
-                        <span className="text-gray-400 text-xs">{job.period}</span>
+                        <h3 className="text-lime-300 font-semibold">
+                          {job.role}
+                        </h3>
+                        <span className="text-gray-400 text-xs">
+                          {job.period}
+                        </span>
                       </div>
-                      <p className="text-gray-300 text-sm font-medium mb-1">{job.company}</p>
-                      <p className="text-gray-500 text-xs mb-2">{job.location}</p>
-                      <p className="text-gray-400 text-sm leading-relaxed">{job.details}</p>
+                      <p className="text-gray-300 text-sm font-medium mb-1">
+                        {job.company}
+                      </p>
+                      <p className="text-gray-500 text-xs mb-2">
+                        {job.location}
+                      </p>
+                      <p className="text-gray-400 text-sm leading-relaxed">
+                        {job.details}
+                      </p>
                     </motion.div>
                   ))}
                 </div>

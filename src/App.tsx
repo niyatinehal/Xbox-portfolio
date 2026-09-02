@@ -1,38 +1,38 @@
-import React from 'react';
-import { Routes, Route } from 'react-router-dom';
-import { motion } from 'framer-motion';
-import Header from './components/Header';
-import WelcomeSection from './components/WelcomeSection';
-import TileCard from './components/TileCard';
-import BackgroundEffects from './components/BackgroundEffects';
-import Footer from './components/Footer';
-import { User, FolderOpen, Settings } from 'lucide-react';
+import React from "react";
+import { Routes, Route } from "react-router-dom";
+import { motion } from "framer-motion";
+import Header from "./components/Header";
+import WelcomeSection from "./components/WelcomeSection";
+import TileCard from "./components/TileCard";
+import BackgroundEffects from "./components/BackgroundEffects";
+import Footer from "./components/Footer";
+import { User, FolderOpen, Settings } from "lucide-react";
 
 // Import pages
-import ProfilePage from './profile/page';
-import ProjectsPage from './projects/page';
-import SettingsPage from './settings/page';
+import ProfilePage from "./profile/page";
+import ProjectsPage from "./projects/page";
+import SettingsPage from "./settings/page";
 
 function App() {
   const tiles = [
     {
-      title: "Profile",
-      description: "Summary, Bio & Resume",
+      title: "About",
+      description: "Experience, strengths & approach",
       icon: User,
-      link: "/profile"
+      link: "/profile",
     },
     {
-      title: "Projects",
-      description: "Case studies and apps built",
+      title: "Work",
+      description: "Selected products, dashboards & launches",
       icon: FolderOpen,
-      link: "/projects"
+      link: "/projects",
     },
     {
-      title: "Settings",
-      description: "Contact info, preferences",
+      title: "Contact",
+      description: "Availability, links & intro call",
       icon: Settings,
-      link: "/settings"
-    }
+      link: "/settings",
+    },
   ];
 
   return (
@@ -79,8 +79,10 @@ function App() {
                 >
                   <div className="inline-block px-8 py-4 bg-gray-900/50 backdrop-blur-md rounded-2xl border border-gray-700/50">
                     <p className="text-gray-400 text-lg">
-                      Current XP: <span className="text-lime-400 font-bold">2,847</span> |
-                      Next Level: <span className="text-lime-400 font-bold">3,000</span>
+                      Current XP:{" "}
+                      <span className="text-lime-400 font-bold">2,847</span> |
+                      Next Level:{" "}
+                      <span className="text-lime-400 font-bold">3,000</span>
                     </p>
                     <div className="mt-3 w-64 h-2 bg-gray-700 rounded-full overflow-hidden">
                       <motion.div
@@ -97,11 +99,20 @@ function App() {
           />
 
           {/* Sub-pages */}
-          <Route path="/profile" element={<ProfilePage />} />
-          <Route path="/projects" element={<ProjectsPage />} />
-          <Route path="/settings" element={<SettingsPage />} />
+          <Route
+            path="/profile"
+            element={<ProfilePage />}
+          />
+          <Route
+            path="/projects"
+            element={<ProjectsPage />}
+          />
+          <Route
+            path="/settings"
+            element={<SettingsPage />}
+          />
         </Routes>
-        
+
         <Footer />
       </div>
     </div>
