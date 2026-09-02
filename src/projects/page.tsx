@@ -32,21 +32,21 @@ const projects = [
     description:
       'An interview-prep roadmap reimagined as a city you build, task by task. Every task you tick constructs something permanent on the skyline, and cloud-synced progress means nothing you build is ever taken away — a bad week costs momentum, never the skyline.',
     tags: ['React', 'TypeScript', 'Vite', 'Supabase', 'Gamification', 'Progress Systems'],
-    link: '',
+    link: 'https://roadmap-city.vercel.app/',
     githubLink: '',
     gradient: 'from-cyan-600 via-sky-600 to-blue-800',
     accentColor: 'bg-cyan-500',
     rating: 5,
-    preview: null,
-    video: '',
+    preview: '/previews/roadmap-city.webp',
+    video: '/videos/roadmap-city.mp4',
     trailer: '',
     trailerDuration: 0,
-    trailerNote: '',
+    trailerNote: 'Screen recording',
     category: 'Gamified learning',
-    status: 'In development',
+    status: 'Live',
     previewType: 'city',
-    linkLabel: 'In development',
-    linkKind: 'private',
+    linkLabel: 'Live Site',
+    linkKind: 'live',
     featured: false,
   },
   {
@@ -206,102 +206,6 @@ export default function ProjectsPage() {
           alt={project.title}
           className="w-full h-full object-cover object-top"
         />
-      );
-    }
-
-    if (project.previewType === 'city') {
-      return (
-        <div className="w-full h-full relative overflow-hidden" style={{ backgroundColor: '#05080f' }}>
-          <div className="absolute -top-24 -left-16 w-80 h-80 rounded-full blur-3xl opacity-30 bg-cyan-400" />
-          <div className="absolute -bottom-28 -right-10 w-96 h-96 rounded-full blur-3xl opacity-25 bg-blue-600" />
-          <div
-            className="absolute inset-0 opacity-[0.06]"
-            style={{
-              backgroundImage:
-                'linear-gradient(rgba(255,255,255,0.4) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.4) 1px, transparent 1px)',
-              backgroundSize: '26px 26px',
-            }}
-          />
-
-          <div className="relative h-full w-full flex flex-col justify-center gap-7">
-            <div className="w-full max-w-[1080px] mx-auto px-10 grid grid-cols-[1.05fr_0.95fr] gap-10 items-center">
-              {/* The pitch */}
-              <div>
-                <p className="text-[10px] uppercase tracking-[0.3em] text-white/40 mb-3">
-                  Gamified learning
-                </p>
-                <p className="text-[44px] leading-none font-extrabold tracking-tight text-white">
-                  Roadmap <span className="text-cyan-300">City</span>
-                </p>
-                <p className="mt-4 text-xl font-medium leading-snug text-white/90">
-                  Tick a task. The skyline grows.
-                </p>
-                <p className="mt-2.5 text-xs leading-relaxed text-white/45 max-w-[38ch]">
-                  Nothing you build is ever taken away — a bad week costs momentum,
-                  never the skyline.
-                </p>
-                <div className="flex flex-wrap gap-2 mt-5">
-                  {['React + TypeScript', 'Supabase Auth', 'Cloud-synced'].map((chip) => (
-                    <span
-                      key={chip}
-                      className="px-3 py-1.5 rounded-full border border-white/15 bg-white/[0.04] text-[10px] font-medium text-white/70"
-                    >
-                      {chip}
-                    </span>
-                  ))}
-                </div>
-              </div>
-
-              {/* Skyline specimen */}
-              <div className="rounded-[22px] border border-white/10 bg-white/[0.03] backdrop-blur-md p-5 shadow-[0_30px_80px_rgba(0,0,0,0.55)]">
-                <p className="text-[9px] uppercase tracking-[0.28em] text-white/35 mb-4">
-                  Your skyline
-                </p>
-                <div className="flex items-end gap-2 h-24 mb-3">
-                  {[38, 62, 30, 84, 52, 96, 44, 70, 26, 58].map((h, i) => (
-                    <div
-                      key={i}
-                      className={`flex-1 rounded-t-md border-t border-x ${
-                        i % 3 === 0
-                          ? 'bg-cyan-300/70 border-cyan-200/40'
-                          : 'bg-white/[0.09] border-white/15'
-                      }`}
-                      style={{ height: `${h}%` }}
-                    />
-                  ))}
-                </div>
-                <p className="text-[10px] leading-relaxed text-white/40">
-                  Every completed task constructs something permanent.
-                </p>
-              </div>
-            </div>
-
-            {/* How it works */}
-            <div className="w-full max-w-[1080px] mx-auto px-10 grid grid-cols-3 gap-4">
-              {[
-                { step: '01', name: 'Tick a task', note: 'A building goes up for good' },
-                { step: '02', name: 'Cloud-synced', note: 'Per-user progress, secured by RLS' },
-                { step: '03', name: 'Export JSON', note: 'Months of progress, yours to keep' },
-              ].map((section, i) => (
-                <div
-                  key={section.step}
-                  className="rounded-2xl border border-white/10 bg-white/[0.03] backdrop-blur-sm px-4 py-3"
-                >
-                  <div className="flex items-center gap-2 mb-1.5">
-                    <span
-                      className={`h-1.5 w-1.5 rounded-full ${
-                        i === 0 ? 'bg-cyan-300' : 'bg-blue-400'
-                      }`}
-                    />
-                    <span className="text-[9px] font-mono text-white/30">{section.step}</span>
-                    <span className="text-[11px] font-semibold text-white/85">{section.name}</span>
-                  </div>
-                  <p className="text-[10px] leading-relaxed text-white/40">{section.note}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
       );
     }
 
