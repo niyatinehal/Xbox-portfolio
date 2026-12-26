@@ -19,7 +19,7 @@ const WelcomeSection = () => {
           type: "spring",
           stiffness: 100,
         }}
-        className="text-6xl md:text-7xl font-bold text-white mb-6 tracking-tight"
+        className="text-4xl sm:text-6xl md:text-7xl font-bold text-white mb-6 tracking-tight"
       >
         I build polished digital experiences for
         <span className="block text-transparent bg-clip-text bg-gradient-to-r from-lime-400 to-green-400">

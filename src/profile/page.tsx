@@ -181,8 +181,7 @@ export default function ProfilePage() {
                     transition={{ ...transition, delay: 0.65 }}
                     className="text-sm text-lime-400/80 mb-4"
                   >
-                    Websites, SaaS products & client experiences built for
-                    growth
+                    Integrations, payments & client-facing products
                   </motion.p>
 
                   {/* XP Bar */}
@@ -343,6 +342,9 @@ export default function ProfilePage() {
                     "Node.js",
                     "Express.js",
                     "PostgreSQL",
+                    "Prisma",
+                    "Redis",
+                    "BullMQ",
                     "MongoDB",
                     "Drizzle ORM",
                     "TanStack Query",
@@ -381,6 +383,14 @@ export default function ProfilePage() {
                 </h2>
                 <div className="space-y-4">
                   {[
+                    {
+                      role: "Full-stack Developer",
+                      company: "ARP Digital",
+                      period: "2026 – Present",
+                      location: "B2B payments fintech",
+                      details:
+                        "Partner integrations, operational alerts and pricing for a cross-border payments platform; working with clients and partners to solve API integration issues.",
+                    },
                     {
                       role: "Full-stack Developer",
                       company: "CodeDecoders",

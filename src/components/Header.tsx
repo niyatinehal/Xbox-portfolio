@@ -49,7 +49,7 @@ const Header = () => {
         initial={{ opacity: 0, y: -20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, ease: 'easeOut' }}
-        className="w-full px-8 py-6 relative z-40"
+        className="w-full px-4 md:px-8 py-6 relative z-40"
       >
         <div className="flex justify-between items-center">
           {/* Left - Profile */}
@@ -57,15 +57,15 @@ const Header = () => {
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="flex items-center space-x-4 cursor-pointer"
+            className="flex items-center space-x-3 md:space-x-4 cursor-pointer"
             onClick={() => navigate('/')}
           >
-            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-lime-400 to-green-500 flex items-center justify-center text-black font-bold text-xl shadow-lg shadow-lime-400/30">
+            <div className="w-12 h-12 md:w-16 md:h-16 flex-shrink-0 rounded-full bg-gradient-to-br from-lime-400 to-green-500 flex items-center justify-center text-black font-bold text-xl shadow-lg shadow-lime-400/30">
               NN
             </div>
             <div>
-              <h1 className="text-white font-bold text-2xl">Niyati Nehal</h1>
-              <p className="text-lime-400 text-sm font-semibold tracking-wide">Level 2 Fullstack Explorer</p>
+              <h1 className="text-white font-bold text-lg md:text-2xl">Niyati Nehal</h1>
+              <p className="text-lime-400 text-xs md:text-sm font-semibold md:tracking-wide">Level 2 Fullstack Explorer</p>
             </div>
           </motion.div>
 
@@ -74,9 +74,9 @@ const Header = () => {
             initial={{ opacity: 0, x: 20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.6, delay: 0.3 }}
-            className="flex items-center space-x-6"
+            className="flex items-center space-x-0 md:space-x-6"
           >
-            <span className="text-white font-mono text-xl">{currentTime}</span>
+            <span className="hidden md:inline text-white font-mono text-xl">{currentTime}</span>
 
             {/* Volume toggle */}
             <button
