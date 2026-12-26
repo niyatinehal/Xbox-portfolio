@@ -4,6 +4,121 @@ import { ExternalLink, Github, Star, ChevronRight, Sparkles, Lock } from 'lucide
 
 const projects = [
   {
+    title: 'Worli Cottage',
+    subtitle: 'Booking and check-in for a working farm stay',
+    description:
+      'A public site, online guest check-in and host dashboard for a farm stay near Bangalore. It checks Airbnb calendars before taking a booking, so two guests cannot take the same dates, and tells the host about each booking on Discord.',
+    tags: ['React', 'TypeScript', 'Supabase', 'Playwright'],
+    link: 'https://www.worlicottage.com',
+    githubLink: 'https://github.com/niyatinehal/worli_cottages_checkin_portal',
+    gradient: 'from-stone-800 via-orange-950 to-stone-900',
+    accentColor: 'bg-orange-400',
+    rating: 5,
+    preview: '/previews/worli-cottage.webp',
+    video: '',
+    trailer: '',
+    trailerDuration: 0,
+    trailerNote: '',
+    category: 'Client product',
+    status: 'Live',
+    previewType: 'app',
+    linkLabel: 'Live Site',
+    linkKind: 'live',
+    featured: false,
+  },
+  {
+    title: 'xray',
+    subtitle: 'Turn a codebase into a live 3D system',
+    description:
+      'A Claude Code skill for developers that turns a codebase into a 3D model of the running system, in one offline page. You can follow a request hop by hop, add traffic until a queue backs up, or take an outside service down. Every block and pipe points to the file and line it came from.',
+    tags: ['Claude Code', 'Node.js', 'Three.js', 'Playwright'],
+    link: '',
+    githubLink: 'https://github.com/niyatinehal/xray',
+    gradient: 'from-slate-700 via-slate-800 to-zinc-900',
+    accentColor: 'bg-slate-400',
+    rating: 5,
+    preview: '/previews/xray.webp',
+    video: '',
+    trailer: '',
+    trailerDuration: 0,
+    trailerNote: '',
+    category: 'Developer tool',
+    status: 'Open source',
+    previewType: 'app',
+    linkLabel: 'View Code',
+    linkKind: 'source',
+    featured: false,
+  },
+  {
+    title: 'Ascend',
+    subtitle: 'Goals turned into a plan you can follow',
+    description:
+      'An Android app and home-screen widget for people who want to turn goals into a daily plan. You describe your goals, and AI drafts milestones, a weekly routine and a first week of tasks for you to review. Plain Kotlin code checks each draft for bad dates, duplicates, circular dependencies and overloaded days before you accept it.',
+    tags: ['Kotlin', 'Jetpack Compose', 'Room', 'Jetpack Glance', 'Cloudflare Workers'],
+    link: 'https://github.com/niyatinehal/Ascend/releases/latest',
+    githubLink: 'https://github.com/niyatinehal/Ascend',
+    gradient: 'from-amber-900 via-stone-900 to-zinc-900',
+    accentColor: 'bg-amber-400',
+    rating: 5,
+    preview: '/previews/ascend.webp',
+    video: '',
+    trailer: '',
+    trailerDuration: 0,
+    trailerNote: 'Architecture model',
+    category: 'Android app',
+    status: 'Released',
+    previewType: 'app',
+    linkLabel: 'Get the APK',
+    linkKind: 'release',
+    featured: false,
+  },
+  {
+    title: 'Novu x-ray',
+    subtitle: 'A notification system you can watch run',
+    description:
+      'An interactive 3D model of the open-source Novu pipeline, built from its code. Follow one message through APIs, queues, workers and webhooks, add traffic or take a provider down. Building it turned up a usage-counting bug, reported with a tested fix.',
+    tags: ['BullMQ', 'Webhooks', 'System Design', 'Open Source'],
+    link: 'https://niyatinehal.github.io/novu-xray/',
+    githubLink: 'https://github.com/niyatinehal/novu-xray',
+    gradient: 'from-slate-800 via-indigo-950 to-slate-900',
+    accentColor: 'bg-indigo-400',
+    rating: 5,
+    preview: '/previews/novu-xray.webp',
+    video: '',
+    trailer: '',
+    trailerDuration: 0,
+    trailerNote: '',
+    category: 'Open source',
+    status: 'Live',
+    previewType: 'app',
+    linkLabel: 'Live Site',
+    linkKind: 'live',
+    featured: false,
+  },
+  {
+    title: 'Kindling',
+    subtitle: 'Family wellness platform & brand experience',
+    description:
+      'One app the whole family opens together: weekly water, sleep, and workout rings, plus rule-based plans that adapt to injuries and conditions and explain what they left out and why. Meals are suggested from what is already in the kitchen, all wrapped in a calm, trust-building brand experience for families.',
+    tags: ['Next.js', 'TypeScript', 'Supabase', 'Prisma', 'Wellness Branding', 'Responsive UI'],
+    link: 'https://wellness-platform-sigma.vercel.app',
+    githubLink: 'https://github.com/niyatinehal/kindling',
+    gradient: 'from-emerald-800 via-green-800 to-teal-900',
+    accentColor: 'bg-emerald-500',
+    rating: 5,
+    preview: '/previews/kindling.png',
+    video: '/videos/kindling.mp4',
+    trailer: '',
+    trailerDuration: 0,
+    trailerNote: 'Screen recording',
+    category: 'Wellness platform',
+    status: 'Live',
+    previewType: 'wellness',
+    linkLabel: 'Live Site',
+    linkKind: 'live',
+    featured: false,
+  },
+  {
     title: 'Innverse',
     subtitle: 'Modern business website & brand story',
     description:
@@ -27,52 +142,6 @@ const projects = [
     featured: true,
   },
   {
-    title: 'Roadmap City',
-    subtitle: 'Interview prep as a city you build',
-    description:
-      'An interview-prep roadmap reimagined as a city you build, task by task. Every task you tick constructs something permanent on the skyline, and cloud-synced progress means nothing you build is ever taken away — a bad week costs momentum, never the skyline.',
-    tags: ['React', 'TypeScript', 'Vite', 'Supabase', 'Gamification', 'Progress Systems'],
-    link: 'https://roadmap-city.vercel.app/',
-    githubLink: '',
-    gradient: 'from-cyan-600 via-sky-600 to-blue-800',
-    accentColor: 'bg-cyan-500',
-    rating: 5,
-    preview: '/previews/roadmap-city.webp',
-    video: '/videos/roadmap-city.mp4',
-    trailer: '',
-    trailerDuration: 0,
-    trailerNote: 'Screen recording',
-    category: 'Gamified learning',
-    status: 'Live',
-    previewType: 'city',
-    linkLabel: 'Live Site',
-    linkKind: 'live',
-    featured: false,
-  },
-  {
-    title: 'Kindling',
-    subtitle: 'Family wellness platform & brand experience',
-    description:
-      'One app the whole family opens together: weekly water, sleep, and workout rings, plus rule-based plans that adapt to injuries and conditions and explain what they left out and why. Meals are suggested from what is already in the kitchen, all wrapped in a calm, trust-building brand experience for families.',
-    tags: ['Next.js', 'TypeScript', 'Supabase', 'Prisma', 'Wellness Branding', 'Responsive UI'],
-    link: 'https://wellness-platform-sigma.vercel.app',
-    githubLink: '',
-    gradient: 'from-emerald-800 via-green-800 to-teal-900',
-    accentColor: 'bg-emerald-500',
-    rating: 5,
-    preview: '/previews/kindling.png',
-    video: '/videos/kindling.mp4',
-    trailer: '',
-    trailerDuration: 0,
-    trailerNote: 'Screen recording',
-    category: 'Wellness platform',
-    status: 'Live',
-    previewType: 'wellness',
-    linkLabel: 'Live Site',
-    linkKind: 'live',
-    featured: false,
-  },
-  {
     title: 'Creo — Collaborative Whiteboard',
     subtitle: 'Real-time distributed whiteboard',
     description:
@@ -92,6 +161,29 @@ const projects = [
     status: 'Live',
     previewType: 'dashboard',
     linkLabel: 'Live Demo',
+    linkKind: 'live',
+    featured: false,
+  },
+  {
+    title: 'Skillstreak (Roadmap City)',
+    subtitle: 'Interview prep as a city you build',
+    description:
+      'An interview-prep roadmap reimagined as a city you build, task by task. Every task you tick constructs something permanent on the skyline, and cloud-synced progress means nothing you build is ever taken away — a bad week costs momentum, never the skyline.',
+    tags: ['React', 'TypeScript', 'Vite', 'Supabase', 'Gamification', 'Progress Systems'],
+    link: 'https://roadmap-city.vercel.app/',
+    githubLink: '',
+    gradient: 'from-cyan-600 via-sky-600 to-blue-800',
+    accentColor: 'bg-cyan-500',
+    rating: 5,
+    preview: '/previews/roadmap-city.webp',
+    video: '/videos/roadmap-city.mp4',
+    trailer: '',
+    trailerDuration: 0,
+    trailerNote: 'Screen recording',
+    category: 'Gamified learning',
+    status: 'Live',
+    previewType: 'city',
+    linkLabel: 'Live Site',
     linkKind: 'live',
     featured: false,
   },
@@ -292,15 +384,15 @@ export default function ProjectsPage() {
         />
       </div>
 
-      <div className="relative z-10 flex min-h-screen">
+      <div className="relative z-10 flex flex-col md:flex-row min-h-screen">
         {/* ── Sidebar ── */}
         <motion.aside
           initial={{ opacity: 0, x: -40 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ ...transition, delay: 0.1 }}
-          className="w-72 flex-shrink-0 border-r border-gray-800/70 flex flex-col py-10 px-4 gap-2 overflow-y-auto"
+          className="w-full md:w-72 flex-shrink-0 border-b md:border-b-0 md:border-r border-gray-800/70 flex flex-row md:flex-col py-4 md:py-10 px-4 gap-2 overflow-x-auto md:overflow-x-visible md:overflow-y-auto"
         >
-          <p className="text-xs text-gray-500 uppercase tracking-widest px-3 mb-4">
+          <p className="hidden md:block text-xs text-gray-500 uppercase tracking-widest px-3 mb-4">
             Selected work
           </p>
 
@@ -312,7 +404,7 @@ export default function ProjectsPage() {
               animate={{ opacity: 1, x: 0 }}
               transition={{ ...transition, delay: 0.15 + i * 0.08 }}
               whileHover={{ x: 4 }}
-              className={`relative w-full text-left rounded-xl transition-all duration-200 group overflow-hidden ${
+              className={`relative w-52 md:w-full flex-shrink-0 text-left rounded-xl transition-all duration-200 group overflow-hidden ${
                 p.featured ? 'px-4 py-4' : 'px-4 py-3'
               } ${
                 p.featured
@@ -368,7 +460,7 @@ export default function ProjectsPage() {
           ))}
 
           {/* Stats strip */}
-          <div className="mt-auto pt-6 border-t border-gray-800/60 px-3">
+          <div className="hidden md:block mt-auto pt-6 border-t border-gray-800/60 px-3">
             <p className="text-xs text-gray-600">
               <span className="text-lime-400 font-bold">{projects.length}</span> featured builds
             </p>
@@ -379,7 +471,7 @@ export default function ProjectsPage() {
         </motion.aside>
 
         {/* ── Detail Panel ── */}
-        <div className="flex-1 overflow-y-auto min-h-screen">
+        <div className="flex-1 min-w-0 overflow-y-auto min-h-screen">
           <AnimatePresence mode="wait">
             <motion.div
               key={selected}
@@ -392,7 +484,7 @@ export default function ProjectsPage() {
               {/* Cover area — browser chrome + screenshot */}
               {(() => {
                 const cover = (
-                  <div className={`relative h-[clamp(440px,60vh,700px)] bg-gradient-to-br ${project.gradient} flex flex-col`}>
+                  <div className={`relative h-[290px] md:h-[clamp(440px,60vh,700px)] bg-gradient-to-br ${project.gradient} flex flex-col`}>
                     {/* Top strip: a real browser frame only when the cover is a real screenshot,
                         otherwise a case-study label so nothing poses as a screenshot */}
                     {project.preview ? (
@@ -412,7 +504,7 @@ export default function ProjectsPage() {
                             rel="noopener noreferrer"
                             className="text-lime-400 text-xs font-semibold hover:text-lime-300 transition-colors flex-shrink-0"
                           >
-                            ↗ Live
+                            {project.linkKind === 'live' ? '↗ Live' : '↗ Open'}
                           </a>
                         )}
                       </div>
@@ -441,7 +533,7 @@ export default function ProjectsPage() {
                     {/* Screenshot / trailer */}
                     <div className="flex-1 overflow-hidden relative">
                       {renderPreview()}
-                      {(project.trailer || project.video) && (
+                      {(project.trailer || project.video || project.trailerNote) && (
                         <div className="absolute bottom-4 left-5 z-10 flex items-center gap-2 rounded-full border border-white/15 bg-black/55 backdrop-blur-sm px-3 py-1.5">
                           <motion.span
                             animate={{ opacity: [1, 0.25, 1] }}
@@ -449,7 +541,7 @@ export default function ProjectsPage() {
                             className="h-1.5 w-1.5 rounded-full bg-lime-400"
                           />
                           <span className="text-[10px] uppercase tracking-[0.2em] text-white/70">
-                            {project.video ? project.trailerNote : `Trailer · ${project.trailerNote}`}
+                            {project.trailer && !project.video ? `Trailer · ${project.trailerNote}` : project.trailerNote}
                           </span>
                         </div>
                       )}
@@ -486,7 +578,7 @@ export default function ProjectsPage() {
               })()}
 
               {/* Body */}
-              <div className="flex-1 px-8 py-8">
+              <div className="flex-1 px-5 md:px-8 py-8">
                 <div className="grid grid-cols-1 xl:grid-cols-[minmax(0,1fr)_300px] gap-10 items-start max-w-6xl">
                 <div className="max-w-3xl">
                 {/* Project number + title (moved from cover) */}
